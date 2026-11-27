@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Abstract artwork for a CCTV buying guide">
+  <rect width="1200" height="630" fill="#eef3f0"/>
+  <rect x="80" y="80" width="1040" height="470" rx="36" fill="#ffffff" stroke="#d9e2dc"/>
+  <rect x="130" y="140" width="260" height="22" rx="11" fill="#1f5f4a" opacity="0.55"/>
+  <rect x="130" y="205" width="620" height="34" rx="17" fill="#171717" opacity="0.85"/>
+  <rect x="130" y="270" width="520" height="20" rx="10" fill="#5f6360" opacity="0.55"/>
+  <rect x="130" y="315" width="440" height="20" rx="10" fill="#5f6360" opacity="0.4"/>
+  <rect x="130" y="380" width="180" height="54" rx="27" fill="#1f5f4a" opacity="0.15"/>
+  <circle cx="930" cy="330" r="120" fill="#1f5f4a" opacity="0.12"/>
+  <circle cx="930" cy="330" r="58" fill="#1f5f4a" opacity="0.25"/>
+  <text x="130" y="500" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#5f6360">Editorial sample artwork</text>
+</svg>
